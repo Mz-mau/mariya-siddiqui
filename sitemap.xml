@@ -4,13 +4,22 @@
   <url>
     <loc>https://mariya-siddiqui.vercel.app/</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui.jpg</image:loc>
       <image:title>Mariya Siddiqui – Youth Advocate and AI Speaker</image:title>
-      <image:caption>Official photograph of Mariya Siddiqui</image:caption>
+      <image:caption>Official portrait of Mariya Siddiqui</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-ymca-facing-the-future-award.jpg</image:loc>
+      <image:title>Mariya Siddiqui YMCA Facing the Future Recognition</image:title>
+      <image:caption>Mariya Siddiqui receiving YMCA Facing the Future Certificate of Participation alongside Alina Eshal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-youth-advocacy-the-y-event.jpg</image:loc>
+      <image:title>Mariya Siddiqui Youth Advocacy at The Y in Western Australia</image:title>
+      <image:caption>Mariya Siddiqui at The Y youth leadership forum</image:caption>
     </image:image>
   </url>
 </urlset>
-EOF && cd /Users/mariya/.gemini/antigravity/scratch/mariya-portfolio && git add . && git commit -m "Add discoverable img elements, SEO metadata, and structured data for Mariya Siddiqui photograph" && git push origin main && vercel --prod

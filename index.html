@@ -216,6 +216,66 @@ h1 em{background:linear-gradient(90deg,var(--accent),var(--gold),var(--accent));
 .speak-cta p{font-size:.95rem}
 .speak-cta .btn{padding:.5rem 1.1rem;font-size:.82rem}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1!important}.bar{display:none}}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.gallery-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px -15px rgba(20,48,47,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(20,48,47,0.2);
+}
+.gallery-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9/13;
+  overflow: hidden;
+  background: var(--tint);
+}
+.gallery-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+.gallery-caption {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-grow: 1;
+}
+.gallery-caption h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--ink);
+}
+.gallery-caption p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.55;
+}
+.gallery-caption .tag {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 0.6rem;
+}
+
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -367,6 +427,53 @@ h1 em{background:linear-gradient(90deg,var(--accent),var(--gold),var(--accent));
   </div>
 </div></section>
 
+
+<section id="gallery" class="gallery">
+  <div class="wrap">
+    <p class="sec-label">IN ACTION &amp; RECOGNITION</p>
+    <h2>Advocacy in Action</h2>
+    <p class="intro-sec">Moments from youth leadership forums, community impact initiatives, and YMCA Facing the Future recognition events in Western Australia.</p>
+    
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <div class="gallery-img-wrap">
+          <img
+            src="/images/mariya-siddiqui-ymca-facing-the-future-award.jpg"
+            alt="Mariya Siddiqui holding her YMCA Facing the Future Certificate of Participation alongside Alina Eshal"
+            width="800"
+            height="1400"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <figcaption class="gallery-caption">
+          <span class="tag">YMCA RECOGNITION</span>
+          <h3>Facing the Future — Youth Leadership</h3>
+          <p>Mariya Siddiqui receiving her Certificate of Participation at the YMCA Facing the Future event, recognised for youth leadership and empowering young voices across Western Australia.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <div class="gallery-img-wrap">
+          <img
+            src="/images/mariya-siddiqui-youth-advocacy-the-y-event.jpg"
+            alt="Mariya Siddiqui at The Y youth advocacy event in Western Australia"
+            width="800"
+            height="1400"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <figcaption class="gallery-caption">
+          <span class="tag">COMMUNITY ENGAGEMENT</span>
+          <h3>Community Leadership &amp; Youth Advocacy</h3>
+          <p>Mariya Siddiqui and fellow youth delegates engaging with community mentors and civic leaders at The Y youth forum in Western Australia.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section id="testimonials" style="padding-top:0"><div class="wrap">
   <p class="sec-label">TESTIMONIALS</p>
   <h2>What judges say about my presenting and technical skills</h2>
@@ -381,7 +488,10 @@ h1 em{background:linear-gradient(90deg,var(--accent),var(--gold),var(--accent));
 <footer><div class="wrap">
   <div><strong>Mariya Siddiqui</strong><br>Youth Advocate | AI Speaker | Chief Operating Officer @The Alina Lab | Human Rights</div>
   <div>Western Australia · <a href="https://www.linkedin.com/in/mariyasiddiqui1/" rel="me noopener">LinkedIn</a><br>© <span id="yr">2026</span> Mariya Siddiqui</div>
-</div></footer>
+</div><div class="wrap" style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px dashed var(--line);font-size:0.85rem;color:var(--muted);line-height:1.6">
+  <p style="margin:0"><em>We acknowledge the Traditional Custodians of the land on which we live, learn, and lead, and pay our respects to Elders past, present, and emerging. We recognise their continuing connection to land, waters, culture, and community.</em></p>
+</div>
+</footer>
 
 <script>
 /* ---------- Profile image component ----------
