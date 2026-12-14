@@ -3,23 +3,44 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mariya-siddiqui.vercel.app/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui.jpg</image:loc>
-      <image:title>Mariya Siddiqui – Youth Advocate and AI Speaker</image:title>
-      <image:caption>Official portrait of Mariya Siddiqui</image:caption>
+      <image:title>Mariya Siddiqui — Youth Advocate, AI &amp; Technology Enthusiast, Public Speaker &amp; COO of The Alina Lab</image:title>
+      <image:caption>Official portrait of Mariya Siddiqui, youth advocate, student leader, AI speaker, and Chief Operating Officer of The Alina Lab in Western Australia.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-ymca-facing-the-future-award.jpg</image:loc>
-      <image:title>Mariya Siddiqui YMCA Facing the Future Recognition</image:title>
-      <image:caption>Mariya Siddiqui receiving YMCA Facing the Future Certificate of Participation alongside Alina Eshal</image:caption>
+      <image:title>Mariya Siddiqui — YMCA Facing the Future Certificate of Participation</image:title>
+      <image:caption>Mariya Siddiqui holding her YMCA Facing the Future Certificate of Participation alongside Alina Eshal in Western Australia.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-youth-advocacy-the-y-event.jpg</image:loc>
-      <image:title>Mariya Siddiqui Youth Advocacy at The Y in Western Australia</image:title>
-      <image:caption>Mariya Siddiqui at The Y youth leadership forum</image:caption>
+      <image:title>Mariya Siddiqui — Community Leadership and Youth Advocacy at The Y</image:title>
+      <image:caption>Mariya Siddiqui engaging with community mentors and fellow youth delegates at The Y event in Western Australia.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mariya-siddiqui.vercel.app/gallery</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui.jpg</image:loc>
+      <image:title>Mariya Siddiqui — Official Portrait</image:title>
+      <image:caption>Professional headshot of Mariya Siddiqui, youth advocate, AI speaker, student leader, and Chief Operating Officer at The Alina Lab.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-ymca-facing-the-future-award.jpg</image:loc>
+      <image:title>Mariya Siddiqui — YMCA Facing the Future Youth Leadership Recognition</image:title>
+      <image:caption>Mariya Siddiqui receiving her YMCA Facing the Future Certificate of Participation alongside Alina Eshal.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-youth-advocacy-the-y-event.jpg</image:loc>
+      <image:title>Mariya Siddiqui — The Y Youth Advocacy Event, Western Australia</image:title>
+      <image:caption>Mariya Siddiqui at The Y youth advocacy event in Western Australia.</image:caption>
     </image:image>
   </url>
 </urlset>
