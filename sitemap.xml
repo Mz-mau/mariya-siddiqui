@@ -3,13 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mariya-siddiqui.vercel.app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui.jpg</image:loc>
       <image:title>Mariya Siddiqui — Youth Advocate, AI &amp; Technology Enthusiast, Public Speaker &amp; COO of The Alina Lab</image:title>
       <image:caption>Official portrait of Mariya Siddiqui, youth advocate, student leader, AI speaker, and Chief Operating Officer of The Alina Lab in Western Australia.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-inside-our-minds-facing-the-future-billboard-perth.jpg</image:loc>
+      <image:title>Mariya Siddiqui — Inside Our Minds Facing the Future Digital Billboard in Perth</image:title>
+      <image:caption>Mariya Siddiqui standing in front of the Inside Our Minds Facing the Future public digital billboard feature in Perth, Western Australia.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-inside-our-minds-filming-clapperboard.jpg</image:loc>
+      <image:title>Mariya Siddiqui — On Set Filming Inside Our Minds</image:title>
+      <image:caption>Mariya Siddiqui holding a production clapperboard on set while filming for the Inside Our Minds campaign.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-ymca-facing-the-future-award.jpg</image:loc>
@@ -24,13 +34,23 @@
   </url>
   <url>
     <loc>https://mariya-siddiqui.vercel.app/gallery</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui.jpg</image:loc>
       <image:title>Mariya Siddiqui — Official Portrait</image:title>
       <image:caption>Professional headshot of Mariya Siddiqui, youth advocate, AI speaker, student leader, and Chief Operating Officer at The Alina Lab.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-inside-our-minds-facing-the-future-billboard-perth.jpg</image:loc>
+      <image:title>Mariya Siddiqui — Inside Our Minds Facing the Future Billboard Feature in Perth</image:title>
+      <image:caption>Mariya Siddiqui in Perth in front of the Inside Our Minds Facing the Future public billboard.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-inside-our-minds-filming-clapperboard.jpg</image:loc>
+      <image:title>Mariya Siddiqui — Inside Our Minds Studio Filming</image:title>
+      <image:caption>Mariya Siddiqui on set with a clapperboard during filming for Inside Our Minds.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mariya-siddiqui.vercel.app/images/mariya-siddiqui-ymca-facing-the-future-award.jpg</image:loc>
